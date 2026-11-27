@@ -1,0 +1,3162 @@
+[
+  {
+    "crop": "Tomato",
+    "market": "Hyderabad",
+    "state": "Telangana",
+    "min_price": 2040,
+    "max_price": 2780,
+    "modal_price": 2440,
+    "unit": "Rs/Quintal",
+    "date": "2026-11-27",
+    "history_7d": [
+      {
+        "date": "2026-11-21",
+        "modal_price": 2190
+      },
+      {
+        "date": "2026-11-22",
+        "modal_price": 2220
+      },
+      {
+        "date": "2026-11-23",
+        "modal_price": 2250
+      },
+      {
+        "date": "2026-11-24",
+        "modal_price": 2220
+      },
+      {
+        "date": "2026-11-25",
+        "modal_price": 2250
+      },
+      {
+        "date": "2026-11-26",
+        "modal_price": 2280
+      },
+      {
+        "date": "2026-11-27",
+        "modal_price": 2440
+      }
+    ]
+  },
+  {
+    "crop": "Tomato",
+    "market": "Bowenpally",
+    "state": "Telangana",
+    "min_price": 1940,
+    "max_price": 2680,
+    "modal_price": 2340,
+    "unit": "Rs/Quintal",
+    "date": "2026-11-27",
+    "history_7d": [
+      {
+        "date": "2026-11-21",
+        "modal_price": 2120
+      },
+      {
+        "date": "2026-11-22",
+        "modal_price": 2150
+      },
+      {
+        "date": "2026-11-23",
+        "modal_price": 2180
+      },
+      {
+        "date": "2026-11-24",
+        "modal_price": 2150
+      },
+      {
+        "date": "2026-11-25",
+        "modal_price": 2180
+      },
+      {
+        "date": "2026-11-26",
+        "modal_price": 2210
+      },
+      {
+        "date": "2026-11-27",
+        "modal_price": 2340
+      }
+    ]
+  },
+  {
+    "crop": "Tomato",
+    "market": "Guntur",
+    "state": "Andhra Pradesh",
+    "min_price": 1890,
+    "max_price": 2630,
+    "modal_price": 2290,
+    "unit": "Rs/Quintal",
+    "date": "2026-11-27",
+    "history_7d": [
+      {
+        "date": "2026-11-21",
+        "modal_price": 2040
+      },
+      {
+        "date": "2026-11-22",
+        "modal_price": 2070
+      },
+      {
+        "date": "2026-11-23",
+        "modal_price": 2100
+      },
+      {
+        "date": "2026-11-24",
+        "modal_price": 2070
+      },
+      {
+        "date": "2026-11-25",
+        "modal_price": 2100
+      },
+      {
+        "date": "2026-11-26",
+        "modal_price": 2130
+      },
+      {
+        "date": "2026-11-27",
+        "modal_price": 2290
+      }
+    ]
+  },
+  {
+    "crop": "Tomato",
+    "market": "Kurnool",
+    "state": "Andhra Pradesh",
+    "min_price": 1790,
+    "max_price": 2530,
+    "modal_price": 2190,
+    "unit": "Rs/Quintal",
+    "date": "2026-11-27",
+    "history_7d": [
+      {
+        "date": "2026-11-21",
+        "modal_price": 1980
+      },
+      {
+        "date": "2026-11-22",
+        "modal_price": 2010
+      },
+      {
+        "date": "2026-11-23",
+        "modal_price": 2040
+      },
+      {
+        "date": "2026-11-24",
+        "modal_price": 2010
+      },
+      {
+        "date": "2026-11-25",
+        "modal_price": 2040
+      },
+      {
+        "date": "2026-11-26",
+        "modal_price": 2070
+      },
+      {
+        "date": "2026-11-27",
+        "modal_price": 2190
+      }
+    ]
+  },
+  {
+    "crop": "Tomato",
+    "market": "Pune",
+    "state": "Maharashtra",
+    "min_price": 2120,
+    "max_price": 2860,
+    "modal_price": 2520,
+    "unit": "Rs/Quintal",
+    "date": "2026-11-27",
+    "history_7d": [
+      {
+        "date": "2026-11-21",
+        "modal_price": 2250
+      },
+      {
+        "date": "2026-11-22",
+        "modal_price": 2280
+      },
+      {
+        "date": "2026-11-23",
+        "modal_price": 2310
+      },
+      {
+        "date": "2026-11-24",
+        "modal_price": 2280
+      },
+      {
+        "date": "2026-11-25",
+        "modal_price": 2310
+      },
+      {
+        "date": "2026-11-26",
+        "modal_price": 2340
+      },
+      {
+        "date": "2026-11-27",
+        "modal_price": 2520
+      }
+    ]
+  },
+  {
+    "crop": "Onion",
+    "market": "Nashik",
+    "state": "Maharashtra",
+    "min_price": 2260,
+    "max_price": 3090,
+    "modal_price": 2710,
+    "unit": "Rs/Quintal",
+    "date": "2026-11-27",
+    "history_7d": [
+      {
+        "date": "2026-11-21",
+        "modal_price": 2950
+      },
+      {
+        "date": "2026-11-22",
+        "modal_price": 2960
+      },
+      {
+        "date": "2026-11-23",
+        "modal_price": 2970
+      },
+      {
+        "date": "2026-11-24",
+        "modal_price": 2920
+      },
+      {
+        "date": "2026-11-25",
+        "modal_price": 2930
+      },
+      {
+        "date": "2026-11-26",
+        "modal_price": 2940
+      },
+      {
+        "date": "2026-11-27",
+        "modal_price": 2710
+      }
+    ]
+  },
+  {
+    "crop": "Onion",
+    "market": "Lasalgaon",
+    "state": "Maharashtra",
+    "min_price": 2300,
+    "max_price": 3130,
+    "modal_price": 2750,
+    "unit": "Rs/Quintal",
+    "date": "2026-11-27",
+    "history_7d": [
+      {
+        "date": "2026-11-21",
+        "modal_price": 3030
+      },
+      {
+        "date": "2026-11-22",
+        "modal_price": 3040
+      },
+      {
+        "date": "2026-11-23",
+        "modal_price": 3050
+      },
+      {
+        "date": "2026-11-24",
+        "modal_price": 3000
+      },
+      {
+        "date": "2026-11-25",
+        "modal_price": 3010
+      },
+      {
+        "date": "2026-11-26",
+        "modal_price": 3020
+      },
+      {
+        "date": "2026-11-27",
+        "modal_price": 2750
+      }
+    ]
+  },
+  {
+    "crop": "Onion",
+    "market": "Bengaluru",
+    "state": "Karnataka",
+    "min_price": 2210,
+    "max_price": 3040,
+    "modal_price": 2660,
+    "unit": "Rs/Quintal",
+    "date": "2026-11-27",
+    "history_7d": [
+      {
+        "date": "2026-11-21",
+        "modal_price": 2860
+      },
+      {
+        "date": "2026-11-22",
+        "modal_price": 2870
+      },
+      {
+        "date": "2026-11-23",
+        "modal_price": 2880
+      },
+      {
+        "date": "2026-11-24",
+        "modal_price": 2830
+      },
+      {
+        "date": "2026-11-25",
+        "modal_price": 2840
+      },
+      {
+        "date": "2026-11-26",
+        "modal_price": 2850
+      },
+      {
+        "date": "2026-11-27",
+        "modal_price": 2660
+      }
+    ]
+  },
+  {
+    "crop": "Onion",
+    "market": "Kolar",
+    "state": "Karnataka",
+    "min_price": 2050,
+    "max_price": 2880,
+    "modal_price": 2500,
+    "unit": "Rs/Quintal",
+    "date": "2026-11-27",
+    "history_7d": [
+      {
+        "date": "2026-11-21",
+        "modal_price": 2750
+      },
+      {
+        "date": "2026-11-22",
+        "modal_price": 2760
+      },
+      {
+        "date": "2026-11-23",
+        "modal_price": 2770
+      },
+      {
+        "date": "2026-11-24",
+        "modal_price": 2720
+      },
+      {
+        "date": "2026-11-25",
+        "modal_price": 2730
+      },
+      {
+        "date": "2026-11-26",
+        "modal_price": 2740
+      },
+      {
+        "date": "2026-11-27",
+        "modal_price": 2500
+      }
+    ]
+  },
+  {
+    "crop": "Onion",
+    "market": "Agra",
+    "state": "Uttar Pradesh",
+    "min_price": 1970,
+    "max_price": 2800,
+    "modal_price": 2420,
+    "unit": "Rs/Quintal",
+    "date": "2026-11-27",
+    "history_7d": [
+      {
+        "date": "2026-11-21",
+        "modal_price": 2610
+      },
+      {
+        "date": "2026-11-22",
+        "modal_price": 2620
+      },
+      {
+        "date": "2026-11-23",
+        "modal_price": 2630
+      },
+      {
+        "date": "2026-11-24",
+        "modal_price": 2580
+      },
+      {
+        "date": "2026-11-25",
+        "modal_price": 2590
+      },
+      {
+        "date": "2026-11-26",
+        "modal_price": 2600
+      },
+      {
+        "date": "2026-11-27",
+        "modal_price": 2420
+      }
+    ]
+  },
+  {
+    "crop": "Potato",
+    "market": "Warangal",
+    "state": "Telangana",
+    "min_price": 1510,
+    "max_price": 2070,
+    "modal_price": 1810,
+    "unit": "Rs/Quintal",
+    "date": "2026-11-27",
+    "history_7d": [
+      {
+        "date": "2026-11-21",
+        "modal_price": 1750
+      },
+      {
+        "date": "2026-11-22",
+        "modal_price": 1780
+      },
+      {
+        "date": "2026-11-23",
+        "modal_price": 1810
+      },
+      {
+        "date": "2026-11-24",
+        "modal_price": 1780
+      },
+      {
+        "date": "2026-11-25",
+        "modal_price": 1810
+      },
+      {
+        "date": "2026-11-26",
+        "modal_price": 1840
+      },
+      {
+        "date": "2026-11-27",
+        "modal_price": 1810
+      }
+    ]
+  },
+  {
+    "crop": "Potato",
+    "market": "Vijayawada",
+    "state": "Andhra Pradesh",
+    "min_price": 1550,
+    "max_price": 2110,
+    "modal_price": 1850,
+    "unit": "Rs/Quintal",
+    "date": "2026-11-27",
+    "history_7d": [
+      {
+        "date": "2026-11-21",
+        "modal_price": 1800
+      },
+      {
+        "date": "2026-11-22",
+        "modal_price": 1830
+      },
+      {
+        "date": "2026-11-23",
+        "modal_price": 1860
+      },
+      {
+        "date": "2026-11-24",
+        "modal_price": 1830
+      },
+      {
+        "date": "2026-11-25",
+        "modal_price": 1860
+      },
+      {
+        "date": "2026-11-26",
+        "modal_price": 1890
+      },
+      {
+        "date": "2026-11-27",
+        "modal_price": 1850
+      }
+    ]
+  },
+  {
+    "crop": "Potato",
+    "market": "Nagpur",
+    "state": "Maharashtra",
+    "min_price": 1460,
+    "max_price": 2020,
+    "modal_price": 1760,
+    "unit": "Rs/Quintal",
+    "date": "2026-11-27",
+    "history_7d": [
+      {
+        "date": "2026-11-21",
+        "modal_price": 1680
+      },
+      {
+        "date": "2026-11-22",
+        "modal_price": 1710
+      },
+      {
+        "date": "2026-11-23",
+        "modal_price": 1740
+      },
+      {
+        "date": "2026-11-24",
+        "modal_price": 1710
+      },
+      {
+        "date": "2026-11-25",
+        "modal_price": 1740
+      },
+      {
+        "date": "2026-11-26",
+        "modal_price": 1770
+      },
+      {
+        "date": "2026-11-27",
+        "modal_price": 1760
+      }
+    ]
+  },
+  {
+    "crop": "Potato",
+    "market": "Hubballi",
+    "state": "Karnataka",
+    "min_price": 1480,
+    "max_price": 2040,
+    "modal_price": 1780,
+    "unit": "Rs/Quintal",
+    "date": "2026-11-27",
+    "history_7d": [
+      {
+        "date": "2026-11-21",
+        "modal_price": 1730
+      },
+      {
+        "date": "2026-11-22",
+        "modal_price": 1760
+      },
+      {
+        "date": "2026-11-23",
+        "modal_price": 1790
+      },
+      {
+        "date": "2026-11-24",
+        "modal_price": 1760
+      },
+      {
+        "date": "2026-11-25",
+        "modal_price": 1790
+      },
+      {
+        "date": "2026-11-26",
+        "modal_price": 1820
+      },
+      {
+        "date": "2026-11-27",
+        "modal_price": 1780
+      }
+    ]
+  },
+  {
+    "crop": "Potato",
+    "market": "Lucknow",
+    "state": "Uttar Pradesh",
+    "min_price": 1440,
+    "max_price": 2000,
+    "modal_price": 1740,
+    "unit": "Rs/Quintal",
+    "date": "2026-11-27",
+    "history_7d": [
+      {
+        "date": "2026-11-21",
+        "modal_price": 1660
+      },
+      {
+        "date": "2026-11-22",
+        "modal_price": 1690
+      },
+      {
+        "date": "2026-11-23",
+        "modal_price": 1720
+      },
+      {
+        "date": "2026-11-24",
+        "modal_price": 1690
+      },
+      {
+        "date": "2026-11-25",
+        "modal_price": 1720
+      },
+      {
+        "date": "2026-11-26",
+        "modal_price": 1750
+      },
+      {
+        "date": "2026-11-27",
+        "modal_price": 1740
+      }
+    ]
+  },
+  {
+    "crop": "Rice",
+    "market": "Hyderabad",
+    "state": "Telangana",
+    "min_price": 3320,
+    "max_price": 3970,
+    "modal_price": 3670,
+    "unit": "Rs/Quintal",
+    "date": "2026-11-27",
+    "history_7d": [
+      {
+        "date": "2026-11-21",
+        "modal_price": 3550
+      },
+      {
+        "date": "2026-11-22",
+        "modal_price": 3580
+      },
+      {
+        "date": "2026-11-23",
+        "modal_price": 3610
+      },
+      {
+        "date": "2026-11-24",
+        "modal_price": 3580
+      },
+      {
+        "date": "2026-11-25",
+        "modal_price": 3610
+      },
+      {
+        "date": "2026-11-26",
+        "modal_price": 3640
+      },
+      {
+        "date": "2026-11-27",
+        "modal_price": 3670
+      }
+    ]
+  },
+  {
+    "crop": "Rice",
+    "market": "Bowenpally",
+    "state": "Telangana",
+    "min_price": 3180,
+    "max_price": 3830,
+    "modal_price": 3530,
+    "unit": "Rs/Quintal",
+    "date": "2026-11-27",
+    "history_7d": [
+      {
+        "date": "2026-11-21",
+        "modal_price": 3450
+      },
+      {
+        "date": "2026-11-22",
+        "modal_price": 3480
+      },
+      {
+        "date": "2026-11-23",
+        "modal_price": 3510
+      },
+      {
+        "date": "2026-11-24",
+        "modal_price": 3480
+      },
+      {
+        "date": "2026-11-25",
+        "modal_price": 3510
+      },
+      {
+        "date": "2026-11-26",
+        "modal_price": 3540
+      },
+      {
+        "date": "2026-11-27",
+        "modal_price": 3530
+      }
+    ]
+  },
+  {
+    "crop": "Rice",
+    "market": "Guntur",
+    "state": "Andhra Pradesh",
+    "min_price": 3110,
+    "max_price": 3760,
+    "modal_price": 3460,
+    "unit": "Rs/Quintal",
+    "date": "2026-11-27",
+    "history_7d": [
+      {
+        "date": "2026-11-21",
+        "modal_price": 3310
+      },
+      {
+        "date": "2026-11-22",
+        "modal_price": 3340
+      },
+      {
+        "date": "2026-11-23",
+        "modal_price": 3370
+      },
+      {
+        "date": "2026-11-24",
+        "modal_price": 3340
+      },
+      {
+        "date": "2026-11-25",
+        "modal_price": 3370
+      },
+      {
+        "date": "2026-11-26",
+        "modal_price": 3400
+      },
+      {
+        "date": "2026-11-27",
+        "modal_price": 3460
+      }
+    ]
+  },
+  {
+    "crop": "Rice",
+    "market": "Kurnool",
+    "state": "Andhra Pradesh",
+    "min_price": 2940,
+    "max_price": 3590,
+    "modal_price": 3290,
+    "unit": "Rs/Quintal",
+    "date": "2026-11-27",
+    "history_7d": [
+      {
+        "date": "2026-11-21",
+        "modal_price": 3210
+      },
+      {
+        "date": "2026-11-22",
+        "modal_price": 3240
+      },
+      {
+        "date": "2026-11-23",
+        "modal_price": 3270
+      },
+      {
+        "date": "2026-11-24",
+        "modal_price": 3240
+      },
+      {
+        "date": "2026-11-25",
+        "modal_price": 3270
+      },
+      {
+        "date": "2026-11-26",
+        "modal_price": 3300
+      },
+      {
+        "date": "2026-11-27",
+        "modal_price": 3290
+      }
+    ]
+  },
+  {
+    "crop": "Rice",
+    "market": "Pune",
+    "state": "Maharashtra",
+    "min_price": 3460,
+    "max_price": 4110,
+    "modal_price": 3810,
+    "unit": "Rs/Quintal",
+    "date": "2026-11-27",
+    "history_7d": [
+      {
+        "date": "2026-11-21",
+        "modal_price": 3650
+      },
+      {
+        "date": "2026-11-22",
+        "modal_price": 3680
+      },
+      {
+        "date": "2026-11-23",
+        "modal_price": 3710
+      },
+      {
+        "date": "2026-11-24",
+        "modal_price": 3680
+      },
+      {
+        "date": "2026-11-25",
+        "modal_price": 3710
+      },
+      {
+        "date": "2026-11-26",
+        "modal_price": 3740
+      },
+      {
+        "date": "2026-11-27",
+        "modal_price": 3810
+      }
+    ]
+  },
+  {
+    "crop": "Wheat",
+    "market": "Nashik",
+    "state": "Maharashtra",
+    "min_price": 2670,
+    "max_price": 3130,
+    "modal_price": 2920,
+    "unit": "Rs/Quintal",
+    "date": "2026-11-27",
+    "history_7d": [
+      {
+        "date": "2026-11-21",
+        "modal_price": 2680
+      },
+      {
+        "date": "2026-11-22",
+        "modal_price": 2710
+      },
+      {
+        "date": "2026-11-23",
+        "modal_price": 2740
+      },
+      {
+        "date": "2026-11-24",
+        "modal_price": 2710
+      },
+      {
+        "date": "2026-11-25",
+        "modal_price": 2740
+      },
+      {
+        "date": "2026-11-26",
+        "modal_price": 2770
+      },
+      {
+        "date": "2026-11-27",
+        "modal_price": 2920
+      }
+    ]
+  },
+  {
+    "crop": "Wheat",
+    "market": "Lasalgaon",
+    "state": "Maharashtra",
+    "min_price": 2720,
+    "max_price": 3180,
+    "modal_price": 2970,
+    "unit": "Rs/Quintal",
+    "date": "2026-11-27",
+    "history_7d": [
+      {
+        "date": "2026-11-21",
+        "modal_price": 2760
+      },
+      {
+        "date": "2026-11-22",
+        "modal_price": 2790
+      },
+      {
+        "date": "2026-11-23",
+        "modal_price": 2820
+      },
+      {
+        "date": "2026-11-24",
+        "modal_price": 2790
+      },
+      {
+        "date": "2026-11-25",
+        "modal_price": 2820
+      },
+      {
+        "date": "2026-11-26",
+        "modal_price": 2850
+      },
+      {
+        "date": "2026-11-27",
+        "modal_price": 2970
+      }
+    ]
+  },
+  {
+    "crop": "Wheat",
+    "market": "Bengaluru",
+    "state": "Karnataka",
+    "min_price": 2620,
+    "max_price": 3080,
+    "modal_price": 2870,
+    "unit": "Rs/Quintal",
+    "date": "2026-11-27",
+    "history_7d": [
+      {
+        "date": "2026-11-21",
+        "modal_price": 2610
+      },
+      {
+        "date": "2026-11-22",
+        "modal_price": 2640
+      },
+      {
+        "date": "2026-11-23",
+        "modal_price": 2670
+      },
+      {
+        "date": "2026-11-24",
+        "modal_price": 2640
+      },
+      {
+        "date": "2026-11-25",
+        "modal_price": 2670
+      },
+      {
+        "date": "2026-11-26",
+        "modal_price": 2700
+      },
+      {
+        "date": "2026-11-27",
+        "modal_price": 2870
+      }
+    ]
+  },
+  {
+    "crop": "Wheat",
+    "market": "Kolar",
+    "state": "Karnataka",
+    "min_price": 2450,
+    "max_price": 2910,
+    "modal_price": 2700,
+    "unit": "Rs/Quintal",
+    "date": "2026-11-27",
+    "history_7d": [
+      {
+        "date": "2026-11-21",
+        "modal_price": 2500
+      },
+      {
+        "date": "2026-11-22",
+        "modal_price": 2530
+      },
+      {
+        "date": "2026-11-23",
+        "modal_price": 2560
+      },
+      {
+        "date": "2026-11-24",
+        "modal_price": 2530
+      },
+      {
+        "date": "2026-11-25",
+        "modal_price": 2560
+      },
+      {
+        "date": "2026-11-26",
+        "modal_price": 2590
+      },
+      {
+        "date": "2026-11-27",
+        "modal_price": 2700
+      }
+    ]
+  },
+  {
+    "crop": "Wheat",
+    "market": "Agra",
+    "state": "Uttar Pradesh",
+    "min_price": 2370,
+    "max_price": 2830,
+    "modal_price": 2620,
+    "unit": "Rs/Quintal",
+    "date": "2026-11-27",
+    "history_7d": [
+      {
+        "date": "2026-11-21",
+        "modal_price": 2380
+      },
+      {
+        "date": "2026-11-22",
+        "modal_price": 2410
+      },
+      {
+        "date": "2026-11-23",
+        "modal_price": 2440
+      },
+      {
+        "date": "2026-11-24",
+        "modal_price": 2410
+      },
+      {
+        "date": "2026-11-25",
+        "modal_price": 2440
+      },
+      {
+        "date": "2026-11-26",
+        "modal_price": 2470
+      },
+      {
+        "date": "2026-11-27",
+        "modal_price": 2620
+      }
+    ]
+  },
+  {
+    "crop": "Cotton",
+    "market": "Warangal",
+    "state": "Telangana",
+    "min_price": 6140,
+    "max_price": 7070,
+    "modal_price": 6640,
+    "unit": "Rs/Quintal",
+    "date": "2026-11-27",
+    "history_7d": [
+      {
+        "date": "2026-11-21",
+        "modal_price": 7150
+      },
+      {
+        "date": "2026-11-22",
+        "modal_price": 7160
+      },
+      {
+        "date": "2026-11-23",
+        "modal_price": 7170
+      },
+      {
+        "date": "2026-11-24",
+        "modal_price": 7120
+      },
+      {
+        "date": "2026-11-25",
+        "modal_price": 7130
+      },
+      {
+        "date": "2026-11-26",
+        "modal_price": 7140
+      },
+      {
+        "date": "2026-11-27",
+        "modal_price": 6640
+      }
+    ]
+  },
+  {
+    "crop": "Cotton",
+    "market": "Vijayawada",
+    "state": "Andhra Pradesh",
+    "min_price": 6270,
+    "max_price": 7200,
+    "modal_price": 6770,
+    "unit": "Rs/Quintal",
+    "date": "2026-11-27",
+    "history_7d": [
+      {
+        "date": "2026-11-21",
+        "modal_price": 7360
+      },
+      {
+        "date": "2026-11-22",
+        "modal_price": 7370
+      },
+      {
+        "date": "2026-11-23",
+        "modal_price": 7380
+      },
+      {
+        "date": "2026-11-24",
+        "modal_price": 7330
+      },
+      {
+        "date": "2026-11-25",
+        "modal_price": 7340
+      },
+      {
+        "date": "2026-11-26",
+        "modal_price": 7350
+      },
+      {
+        "date": "2026-11-27",
+        "modal_price": 6770
+      }
+    ]
+  },
+  {
+    "crop": "Cotton",
+    "market": "Nagpur",
+    "state": "Maharashtra",
+    "min_price": 5950,
+    "max_price": 6880,
+    "modal_price": 6450,
+    "unit": "Rs/Quintal",
+    "date": "2026-11-27",
+    "history_7d": [
+      {
+        "date": "2026-11-21",
+        "modal_price": 6870
+      },
+      {
+        "date": "2026-11-22",
+        "modal_price": 6880
+      },
+      {
+        "date": "2026-11-23",
+        "modal_price": 6890
+      },
+      {
+        "date": "2026-11-24",
+        "modal_price": 6840
+      },
+      {
+        "date": "2026-11-25",
+        "modal_price": 6850
+      },
+      {
+        "date": "2026-11-26",
+        "modal_price": 6860
+      },
+      {
+        "date": "2026-11-27",
+        "modal_price": 6450
+      }
+    ]
+  },
+  {
+    "crop": "Cotton",
+    "market": "Hubballi",
+    "state": "Karnataka",
+    "min_price": 6010,
+    "max_price": 6940,
+    "modal_price": 6510,
+    "unit": "Rs/Quintal",
+    "date": "2026-11-27",
+    "history_7d": [
+      {
+        "date": "2026-11-21",
+        "modal_price": 7080
+      },
+      {
+        "date": "2026-11-22",
+        "modal_price": 7090
+      },
+      {
+        "date": "2026-11-23",
+        "modal_price": 7100
+      },
+      {
+        "date": "2026-11-24",
+        "modal_price": 7050
+      },
+      {
+        "date": "2026-11-25",
+        "modal_price": 7060
+      },
+      {
+        "date": "2026-11-26",
+        "modal_price": 7070
+      },
+      {
+        "date": "2026-11-27",
+        "modal_price": 6510
+      }
+    ]
+  },
+  {
+    "crop": "Cotton",
+    "market": "Lucknow",
+    "state": "Uttar Pradesh",
+    "min_price": 5890,
+    "max_price": 6820,
+    "modal_price": 6390,
+    "unit": "Rs/Quintal",
+    "date": "2026-11-27",
+    "history_7d": [
+      {
+        "date": "2026-11-21",
+        "modal_price": 6800
+      },
+      {
+        "date": "2026-11-22",
+        "modal_price": 6810
+      },
+      {
+        "date": "2026-11-23",
+        "modal_price": 6820
+      },
+      {
+        "date": "2026-11-24",
+        "modal_price": 6770
+      },
+      {
+        "date": "2026-11-25",
+        "modal_price": 6780
+      },
+      {
+        "date": "2026-11-26",
+        "modal_price": 6790
+      },
+      {
+        "date": "2026-11-27",
+        "modal_price": 6390
+      }
+    ]
+  },
+  {
+    "crop": "Maize",
+    "market": "Hyderabad",
+    "state": "Telangana",
+    "min_price": 2230,
+    "max_price": 2690,
+    "modal_price": 2480,
+    "unit": "Rs/Quintal",
+    "date": "2026-11-27",
+    "history_7d": [
+      {
+        "date": "2026-11-21",
+        "modal_price": 2290
+      },
+      {
+        "date": "2026-11-22",
+        "modal_price": 2320
+      },
+      {
+        "date": "2026-11-23",
+        "modal_price": 2350
+      },
+      {
+        "date": "2026-11-24",
+        "modal_price": 2320
+      },
+      {
+        "date": "2026-11-25",
+        "modal_price": 2350
+      },
+      {
+        "date": "2026-11-26",
+        "modal_price": 2380
+      },
+      {
+        "date": "2026-11-27",
+        "modal_price": 2480
+      }
+    ]
+  },
+  {
+    "crop": "Maize",
+    "market": "Bowenpally",
+    "state": "Telangana",
+    "min_price": 2130,
+    "max_price": 2590,
+    "modal_price": 2380,
+    "unit": "Rs/Quintal",
+    "date": "2026-11-27",
+    "history_7d": [
+      {
+        "date": "2026-11-21",
+        "modal_price": 2220
+      },
+      {
+        "date": "2026-11-22",
+        "modal_price": 2250
+      },
+      {
+        "date": "2026-11-23",
+        "modal_price": 2280
+      },
+      {
+        "date": "2026-11-24",
+        "modal_price": 2250
+      },
+      {
+        "date": "2026-11-25",
+        "modal_price": 2280
+      },
+      {
+        "date": "2026-11-26",
+        "modal_price": 2310
+      },
+      {
+        "date": "2026-11-27",
+        "modal_price": 2380
+      }
+    ]
+  },
+  {
+    "crop": "Maize",
+    "market": "Guntur",
+    "state": "Andhra Pradesh",
+    "min_price": 2090,
+    "max_price": 2550,
+    "modal_price": 2340,
+    "unit": "Rs/Quintal",
+    "date": "2026-11-27",
+    "history_7d": [
+      {
+        "date": "2026-11-21",
+        "modal_price": 2140
+      },
+      {
+        "date": "2026-11-22",
+        "modal_price": 2170
+      },
+      {
+        "date": "2026-11-23",
+        "modal_price": 2200
+      },
+      {
+        "date": "2026-11-24",
+        "modal_price": 2170
+      },
+      {
+        "date": "2026-11-25",
+        "modal_price": 2200
+      },
+      {
+        "date": "2026-11-26",
+        "modal_price": 2230
+      },
+      {
+        "date": "2026-11-27",
+        "modal_price": 2340
+      }
+    ]
+  },
+  {
+    "crop": "Maize",
+    "market": "Kurnool",
+    "state": "Andhra Pradesh",
+    "min_price": 1970,
+    "max_price": 2430,
+    "modal_price": 2220,
+    "unit": "Rs/Quintal",
+    "date": "2026-11-27",
+    "history_7d": [
+      {
+        "date": "2026-11-21",
+        "modal_price": 2070
+      },
+      {
+        "date": "2026-11-22",
+        "modal_price": 2100
+      },
+      {
+        "date": "2026-11-23",
+        "modal_price": 2130
+      },
+      {
+        "date": "2026-11-24",
+        "modal_price": 2100
+      },
+      {
+        "date": "2026-11-25",
+        "modal_price": 2130
+      },
+      {
+        "date": "2026-11-26",
+        "modal_price": 2160
+      },
+      {
+        "date": "2026-11-27",
+        "modal_price": 2220
+      }
+    ]
+  },
+  {
+    "crop": "Maize",
+    "market": "Pune",
+    "state": "Maharashtra",
+    "min_price": 2320,
+    "max_price": 2780,
+    "modal_price": 2570,
+    "unit": "Rs/Quintal",
+    "date": "2026-11-27",
+    "history_7d": [
+      {
+        "date": "2026-11-21",
+        "modal_price": 2360
+      },
+      {
+        "date": "2026-11-22",
+        "modal_price": 2390
+      },
+      {
+        "date": "2026-11-23",
+        "modal_price": 2420
+      },
+      {
+        "date": "2026-11-24",
+        "modal_price": 2390
+      },
+      {
+        "date": "2026-11-25",
+        "modal_price": 2420
+      },
+      {
+        "date": "2026-11-26",
+        "modal_price": 2450
+      },
+      {
+        "date": "2026-11-27",
+        "modal_price": 2570
+      }
+    ]
+  },
+  {
+    "crop": "Chilli",
+    "market": "Nashik",
+    "state": "Maharashtra",
+    "min_price": 15230,
+    "max_price": 17820,
+    "modal_price": 16630,
+    "unit": "Rs/Quintal",
+    "date": "2026-11-27",
+    "history_7d": [
+      {
+        "date": "2026-11-21",
+        "modal_price": 15350
+      },
+      {
+        "date": "2026-11-22",
+        "modal_price": 15380
+      },
+      {
+        "date": "2026-11-23",
+        "modal_price": 15410
+      },
+      {
+        "date": "2026-11-24",
+        "modal_price": 15380
+      },
+      {
+        "date": "2026-11-25",
+        "modal_price": 15410
+      },
+      {
+        "date": "2026-11-26",
+        "modal_price": 15440
+      },
+      {
+        "date": "2026-11-27",
+        "modal_price": 16630
+      }
+    ]
+  },
+  {
+    "crop": "Chilli",
+    "market": "Lasalgaon",
+    "state": "Maharashtra",
+    "min_price": 15540,
+    "max_price": 18130,
+    "modal_price": 16940,
+    "unit": "Rs/Quintal",
+    "date": "2026-11-27",
+    "history_7d": [
+      {
+        "date": "2026-11-21",
+        "modal_price": 15790
+      },
+      {
+        "date": "2026-11-22",
+        "modal_price": 15820
+      },
+      {
+        "date": "2026-11-23",
+        "modal_price": 15850
+      },
+      {
+        "date": "2026-11-24",
+        "modal_price": 15820
+      },
+      {
+        "date": "2026-11-25",
+        "modal_price": 15850
+      },
+      {
+        "date": "2026-11-26",
+        "modal_price": 15880
+      },
+      {
+        "date": "2026-11-27",
+        "modal_price": 16940
+      }
+    ]
+  },
+  {
+    "crop": "Chilli",
+    "market": "Bengaluru",
+    "state": "Karnataka",
+    "min_price": 14910,
+    "max_price": 17500,
+    "modal_price": 16310,
+    "unit": "Rs/Quintal",
+    "date": "2026-11-27",
+    "history_7d": [
+      {
+        "date": "2026-11-21",
+        "modal_price": 14920
+      },
+      {
+        "date": "2026-11-22",
+        "modal_price": 14950
+      },
+      {
+        "date": "2026-11-23",
+        "modal_price": 14980
+      },
+      {
+        "date": "2026-11-24",
+        "modal_price": 14950
+      },
+      {
+        "date": "2026-11-25",
+        "modal_price": 14980
+      },
+      {
+        "date": "2026-11-26",
+        "modal_price": 15010
+      },
+      {
+        "date": "2026-11-27",
+        "modal_price": 16310
+      }
+    ]
+  },
+  {
+    "crop": "Chilli",
+    "market": "Kolar",
+    "state": "Karnataka",
+    "min_price": 13990,
+    "max_price": 16580,
+    "modal_price": 15390,
+    "unit": "Rs/Quintal",
+    "date": "2026-11-27",
+    "history_7d": [
+      {
+        "date": "2026-11-21",
+        "modal_price": 14340
+      },
+      {
+        "date": "2026-11-22",
+        "modal_price": 14370
+      },
+      {
+        "date": "2026-11-23",
+        "modal_price": 14400
+      },
+      {
+        "date": "2026-11-24",
+        "modal_price": 14370
+      },
+      {
+        "date": "2026-11-25",
+        "modal_price": 14400
+      },
+      {
+        "date": "2026-11-26",
+        "modal_price": 14430
+      },
+      {
+        "date": "2026-11-27",
+        "modal_price": 15390
+      }
+    ]
+  },
+  {
+    "crop": "Chilli",
+    "market": "Agra",
+    "state": "Uttar Pradesh",
+    "min_price": 13480,
+    "max_price": 16070,
+    "modal_price": 14880,
+    "unit": "Rs/Quintal",
+    "date": "2026-11-27",
+    "history_7d": [
+      {
+        "date": "2026-11-21",
+        "modal_price": 13610
+      },
+      {
+        "date": "2026-11-22",
+        "modal_price": 13640
+      },
+      {
+        "date": "2026-11-23",
+        "modal_price": 13670
+      },
+      {
+        "date": "2026-11-24",
+        "modal_price": 13640
+      },
+      {
+        "date": "2026-11-25",
+        "modal_price": 13670
+      },
+      {
+        "date": "2026-11-26",
+        "modal_price": 13700
+      },
+      {
+        "date": "2026-11-27",
+        "modal_price": 14880
+      }
+    ]
+  },
+  {
+    "crop": "Turmeric",
+    "market": "Warangal",
+    "state": "Telangana",
+    "min_price": 11030,
+    "max_price": 13070,
+    "modal_price": 12130,
+    "unit": "Rs/Quintal",
+    "date": "2026-11-27",
+    "history_7d": [
+      {
+        "date": "2026-11-21",
+        "modal_price": 12910
+      },
+      {
+        "date": "2026-11-22",
+        "modal_price": 12920
+      },
+      {
+        "date": "2026-11-23",
+        "modal_price": 12930
+      },
+      {
+        "date": "2026-11-24",
+        "modal_price": 12880
+      },
+      {
+        "date": "2026-11-25",
+        "modal_price": 12890
+      },
+      {
+        "date": "2026-11-26",
+        "modal_price": 12900
+      },
+      {
+        "date": "2026-11-27",
+        "modal_price": 12130
+      }
+    ]
+  },
+  {
+    "crop": "Turmeric",
+    "market": "Vijayawada",
+    "state": "Andhra Pradesh",
+    "min_price": 11260,
+    "max_price": 13300,
+    "modal_price": 12360,
+    "unit": "Rs/Quintal",
+    "date": "2026-11-27",
+    "history_7d": [
+      {
+        "date": "2026-11-21",
+        "modal_price": 13290
+      },
+      {
+        "date": "2026-11-22",
+        "modal_price": 13300
+      },
+      {
+        "date": "2026-11-23",
+        "modal_price": 13310
+      },
+      {
+        "date": "2026-11-24",
+        "modal_price": 13260
+      },
+      {
+        "date": "2026-11-25",
+        "modal_price": 13270
+      },
+      {
+        "date": "2026-11-26",
+        "modal_price": 13280
+      },
+      {
+        "date": "2026-11-27",
+        "modal_price": 12360
+      }
+    ]
+  },
+  {
+    "crop": "Turmeric",
+    "market": "Nagpur",
+    "state": "Maharashtra",
+    "min_price": 10680,
+    "max_price": 12720,
+    "modal_price": 11780,
+    "unit": "Rs/Quintal",
+    "date": "2026-11-27",
+    "history_7d": [
+      {
+        "date": "2026-11-21",
+        "modal_price": 12400
+      },
+      {
+        "date": "2026-11-22",
+        "modal_price": 12410
+      },
+      {
+        "date": "2026-11-23",
+        "modal_price": 12420
+      },
+      {
+        "date": "2026-11-24",
+        "modal_price": 12370
+      },
+      {
+        "date": "2026-11-25",
+        "modal_price": 12380
+      },
+      {
+        "date": "2026-11-26",
+        "modal_price": 12390
+      },
+      {
+        "date": "2026-11-27",
+        "modal_price": 11780
+      }
+    ]
+  },
+  {
+    "crop": "Turmeric",
+    "market": "Hubballi",
+    "state": "Karnataka",
+    "min_price": 10780,
+    "max_price": 12820,
+    "modal_price": 11880,
+    "unit": "Rs/Quintal",
+    "date": "2026-11-27",
+    "history_7d": [
+      {
+        "date": "2026-11-21",
+        "modal_price": 12780
+      },
+      {
+        "date": "2026-11-22",
+        "modal_price": 12790
+      },
+      {
+        "date": "2026-11-23",
+        "modal_price": 12800
+      },
+      {
+        "date": "2026-11-24",
+        "modal_price": 12750
+      },
+      {
+        "date": "2026-11-25",
+        "modal_price": 12760
+      },
+      {
+        "date": "2026-11-26",
+        "modal_price": 12770
+      },
+      {
+        "date": "2026-11-27",
+        "modal_price": 11880
+      }
+    ]
+  },
+  {
+    "crop": "Turmeric",
+    "market": "Lucknow",
+    "state": "Uttar Pradesh",
+    "min_price": 10550,
+    "max_price": 12590,
+    "modal_price": 11650,
+    "unit": "Rs/Quintal",
+    "date": "2026-11-27",
+    "history_7d": [
+      {
+        "date": "2026-11-21",
+        "modal_price": 12270
+      },
+      {
+        "date": "2026-11-22",
+        "modal_price": 12280
+      },
+      {
+        "date": "2026-11-23",
+        "modal_price": 12290
+      },
+      {
+        "date": "2026-11-24",
+        "modal_price": 12240
+      },
+      {
+        "date": "2026-11-25",
+        "modal_price": 12250
+      },
+      {
+        "date": "2026-11-26",
+        "modal_price": 12260
+      },
+      {
+        "date": "2026-11-27",
+        "modal_price": 11650
+      }
+    ]
+  },
+  {
+    "crop": "Soybean",
+    "market": "Hyderabad",
+    "state": "Telangana",
+    "min_price": 4500,
+    "max_price": 5240,
+    "modal_price": 4900,
+    "unit": "Rs/Quintal",
+    "date": "2026-11-27",
+    "history_7d": [
+      {
+        "date": "2026-11-21",
+        "modal_price": 4810
+      },
+      {
+        "date": "2026-11-22",
+        "modal_price": 4840
+      },
+      {
+        "date": "2026-11-23",
+        "modal_price": 4870
+      },
+      {
+        "date": "2026-11-24",
+        "modal_price": 4840
+      },
+      {
+        "date": "2026-11-25",
+        "modal_price": 4870
+      },
+      {
+        "date": "2026-11-26",
+        "modal_price": 4900
+      },
+      {
+        "date": "2026-11-27",
+        "modal_price": 4900
+      }
+    ]
+  },
+  {
+    "crop": "Soybean",
+    "market": "Bowenpally",
+    "state": "Telangana",
+    "min_price": 4320,
+    "max_price": 5060,
+    "modal_price": 4720,
+    "unit": "Rs/Quintal",
+    "date": "2026-11-27",
+    "history_7d": [
+      {
+        "date": "2026-11-21",
+        "modal_price": 4670
+      },
+      {
+        "date": "2026-11-22",
+        "modal_price": 4700
+      },
+      {
+        "date": "2026-11-23",
+        "modal_price": 4730
+      },
+      {
+        "date": "2026-11-24",
+        "modal_price": 4700
+      },
+      {
+        "date": "2026-11-25",
+        "modal_price": 4730
+      },
+      {
+        "date": "2026-11-26",
+        "modal_price": 4760
+      },
+      {
+        "date": "2026-11-27",
+        "modal_price": 4720
+      }
+    ]
+  },
+  {
+    "crop": "Soybean",
+    "market": "Guntur",
+    "state": "Andhra Pradesh",
+    "min_price": 4230,
+    "max_price": 4970,
+    "modal_price": 4630,
+    "unit": "Rs/Quintal",
+    "date": "2026-11-27",
+    "history_7d": [
+      {
+        "date": "2026-11-21",
+        "modal_price": 4490
+      },
+      {
+        "date": "2026-11-22",
+        "modal_price": 4520
+      },
+      {
+        "date": "2026-11-23",
+        "modal_price": 4550
+      },
+      {
+        "date": "2026-11-24",
+        "modal_price": 4520
+      },
+      {
+        "date": "2026-11-25",
+        "modal_price": 4550
+      },
+      {
+        "date": "2026-11-26",
+        "modal_price": 4580
+      },
+      {
+        "date": "2026-11-27",
+        "modal_price": 4630
+      }
+    ]
+  },
+  {
+    "crop": "Soybean",
+    "market": "Kurnool",
+    "state": "Andhra Pradesh",
+    "min_price": 4000,
+    "max_price": 4740,
+    "modal_price": 4400,
+    "unit": "Rs/Quintal",
+    "date": "2026-11-27",
+    "history_7d": [
+      {
+        "date": "2026-11-21",
+        "modal_price": 4350
+      },
+      {
+        "date": "2026-11-22",
+        "modal_price": 4380
+      },
+      {
+        "date": "2026-11-23",
+        "modal_price": 4410
+      },
+      {
+        "date": "2026-11-24",
+        "modal_price": 4380
+      },
+      {
+        "date": "2026-11-25",
+        "modal_price": 4410
+      },
+      {
+        "date": "2026-11-26",
+        "modal_price": 4440
+      },
+      {
+        "date": "2026-11-27",
+        "modal_price": 4400
+      }
+    ]
+  },
+  {
+    "crop": "Soybean",
+    "market": "Pune",
+    "state": "Maharashtra",
+    "min_price": 4690,
+    "max_price": 5430,
+    "modal_price": 5090,
+    "unit": "Rs/Quintal",
+    "date": "2026-11-27",
+    "history_7d": [
+      {
+        "date": "2026-11-21",
+        "modal_price": 4950
+      },
+      {
+        "date": "2026-11-22",
+        "modal_price": 4980
+      },
+      {
+        "date": "2026-11-23",
+        "modal_price": 5010
+      },
+      {
+        "date": "2026-11-24",
+        "modal_price": 4980
+      },
+      {
+        "date": "2026-11-25",
+        "modal_price": 5010
+      },
+      {
+        "date": "2026-11-26",
+        "modal_price": 5040
+      },
+      {
+        "date": "2026-11-27",
+        "modal_price": 5090
+      }
+    ]
+  },
+  {
+    "crop": "Groundnut",
+    "market": "Nashik",
+    "state": "Maharashtra",
+    "min_price": 6560,
+    "max_price": 7490,
+    "modal_price": 7060,
+    "unit": "Rs/Quintal",
+    "date": "2026-11-27",
+    "history_7d": [
+      {
+        "date": "2026-11-21",
+        "modal_price": 6550
+      },
+      {
+        "date": "2026-11-22",
+        "modal_price": 6580
+      },
+      {
+        "date": "2026-11-23",
+        "modal_price": 6610
+      },
+      {
+        "date": "2026-11-24",
+        "modal_price": 6580
+      },
+      {
+        "date": "2026-11-25",
+        "modal_price": 6610
+      },
+      {
+        "date": "2026-11-26",
+        "modal_price": 6640
+      },
+      {
+        "date": "2026-11-27",
+        "modal_price": 7060
+      }
+    ]
+  },
+  {
+    "crop": "Groundnut",
+    "market": "Lasalgaon",
+    "state": "Maharashtra",
+    "min_price": 6690,
+    "max_price": 7620,
+    "modal_price": 7190,
+    "unit": "Rs/Quintal",
+    "date": "2026-11-27",
+    "history_7d": [
+      {
+        "date": "2026-11-21",
+        "modal_price": 6740
+      },
+      {
+        "date": "2026-11-22",
+        "modal_price": 6770
+      },
+      {
+        "date": "2026-11-23",
+        "modal_price": 6800
+      },
+      {
+        "date": "2026-11-24",
+        "modal_price": 6770
+      },
+      {
+        "date": "2026-11-25",
+        "modal_price": 6800
+      },
+      {
+        "date": "2026-11-26",
+        "modal_price": 6830
+      },
+      {
+        "date": "2026-11-27",
+        "modal_price": 7190
+      }
+    ]
+  },
+  {
+    "crop": "Groundnut",
+    "market": "Bengaluru",
+    "state": "Karnataka",
+    "min_price": 6430,
+    "max_price": 7360,
+    "modal_price": 6930,
+    "unit": "Rs/Quintal",
+    "date": "2026-11-27",
+    "history_7d": [
+      {
+        "date": "2026-11-21",
+        "modal_price": 6370
+      },
+      {
+        "date": "2026-11-22",
+        "modal_price": 6400
+      },
+      {
+        "date": "2026-11-23",
+        "modal_price": 6430
+      },
+      {
+        "date": "2026-11-24",
+        "modal_price": 6400
+      },
+      {
+        "date": "2026-11-25",
+        "modal_price": 6430
+      },
+      {
+        "date": "2026-11-26",
+        "modal_price": 6460
+      },
+      {
+        "date": "2026-11-27",
+        "modal_price": 6930
+      }
+    ]
+  },
+  {
+    "crop": "Groundnut",
+    "market": "Kolar",
+    "state": "Karnataka",
+    "min_price": 6030,
+    "max_price": 6960,
+    "modal_price": 6530,
+    "unit": "Rs/Quintal",
+    "date": "2026-11-27",
+    "history_7d": [
+      {
+        "date": "2026-11-21",
+        "modal_price": 6120
+      },
+      {
+        "date": "2026-11-22",
+        "modal_price": 6150
+      },
+      {
+        "date": "2026-11-23",
+        "modal_price": 6180
+      },
+      {
+        "date": "2026-11-24",
+        "modal_price": 6150
+      },
+      {
+        "date": "2026-11-25",
+        "modal_price": 6180
+      },
+      {
+        "date": "2026-11-26",
+        "modal_price": 6210
+      },
+      {
+        "date": "2026-11-27",
+        "modal_price": 6530
+      }
+    ]
+  },
+  {
+    "crop": "Groundnut",
+    "market": "Agra",
+    "state": "Uttar Pradesh",
+    "min_price": 5820,
+    "max_price": 6750,
+    "modal_price": 6320,
+    "unit": "Rs/Quintal",
+    "date": "2026-11-27",
+    "history_7d": [
+      {
+        "date": "2026-11-21",
+        "modal_price": 5810
+      },
+      {
+        "date": "2026-11-22",
+        "modal_price": 5840
+      },
+      {
+        "date": "2026-11-23",
+        "modal_price": 5870
+      },
+      {
+        "date": "2026-11-24",
+        "modal_price": 5840
+      },
+      {
+        "date": "2026-11-25",
+        "modal_price": 5870
+      },
+      {
+        "date": "2026-11-26",
+        "modal_price": 5900
+      },
+      {
+        "date": "2026-11-27",
+        "modal_price": 6320
+      }
+    ]
+  },
+  {
+    "crop": "Banana",
+    "market": "Warangal",
+    "state": "Telangana",
+    "min_price": 1410,
+    "max_price": 2060,
+    "modal_price": 1760,
+    "unit": "Rs/Quintal",
+    "date": "2026-11-27",
+    "history_7d": [
+      {
+        "date": "2026-11-21",
+        "modal_price": 1900
+      },
+      {
+        "date": "2026-11-22",
+        "modal_price": 1910
+      },
+      {
+        "date": "2026-11-23",
+        "modal_price": 1920
+      },
+      {
+        "date": "2026-11-24",
+        "modal_price": 1870
+      },
+      {
+        "date": "2026-11-25",
+        "modal_price": 1880
+      },
+      {
+        "date": "2026-11-26",
+        "modal_price": 1890
+      },
+      {
+        "date": "2026-11-27",
+        "modal_price": 1760
+      }
+    ]
+  },
+  {
+    "crop": "Banana",
+    "market": "Vijayawada",
+    "state": "Andhra Pradesh",
+    "min_price": 1450,
+    "max_price": 2100,
+    "modal_price": 1800,
+    "unit": "Rs/Quintal",
+    "date": "2026-11-27",
+    "history_7d": [
+      {
+        "date": "2026-11-21",
+        "modal_price": 1960
+      },
+      {
+        "date": "2026-11-22",
+        "modal_price": 1970
+      },
+      {
+        "date": "2026-11-23",
+        "modal_price": 1980
+      },
+      {
+        "date": "2026-11-24",
+        "modal_price": 1930
+      },
+      {
+        "date": "2026-11-25",
+        "modal_price": 1940
+      },
+      {
+        "date": "2026-11-26",
+        "modal_price": 1950
+      },
+      {
+        "date": "2026-11-27",
+        "modal_price": 1800
+      }
+    ]
+  },
+  {
+    "crop": "Banana",
+    "market": "Nagpur",
+    "state": "Maharashtra",
+    "min_price": 1360,
+    "max_price": 2010,
+    "modal_price": 1710,
+    "unit": "Rs/Quintal",
+    "date": "2026-11-27",
+    "history_7d": [
+      {
+        "date": "2026-11-21",
+        "modal_price": 1820
+      },
+      {
+        "date": "2026-11-22",
+        "modal_price": 1830
+      },
+      {
+        "date": "2026-11-23",
+        "modal_price": 1840
+      },
+      {
+        "date": "2026-11-24",
+        "modal_price": 1790
+      },
+      {
+        "date": "2026-11-25",
+        "modal_price": 1800
+      },
+      {
+        "date": "2026-11-26",
+        "modal_price": 1810
+      },
+      {
+        "date": "2026-11-27",
+        "modal_price": 1710
+      }
+    ]
+  },
+  {
+    "crop": "Banana",
+    "market": "Hubballi",
+    "state": "Karnataka",
+    "min_price": 1380,
+    "max_price": 2030,
+    "modal_price": 1730,
+    "unit": "Rs/Quintal",
+    "date": "2026-11-27",
+    "history_7d": [
+      {
+        "date": "2026-11-21",
+        "modal_price": 1880
+      },
+      {
+        "date": "2026-11-22",
+        "modal_price": 1890
+      },
+      {
+        "date": "2026-11-23",
+        "modal_price": 1900
+      },
+      {
+        "date": "2026-11-24",
+        "modal_price": 1850
+      },
+      {
+        "date": "2026-11-25",
+        "modal_price": 1860
+      },
+      {
+        "date": "2026-11-26",
+        "modal_price": 1870
+      },
+      {
+        "date": "2026-11-27",
+        "modal_price": 1730
+      }
+    ]
+  },
+  {
+    "crop": "Banana",
+    "market": "Lucknow",
+    "state": "Uttar Pradesh",
+    "min_price": 1340,
+    "max_price": 1990,
+    "modal_price": 1690,
+    "unit": "Rs/Quintal",
+    "date": "2026-11-27",
+    "history_7d": [
+      {
+        "date": "2026-11-21",
+        "modal_price": 1800
+      },
+      {
+        "date": "2026-11-22",
+        "modal_price": 1810
+      },
+      {
+        "date": "2026-11-23",
+        "modal_price": 1820
+      },
+      {
+        "date": "2026-11-24",
+        "modal_price": 1770
+      },
+      {
+        "date": "2026-11-25",
+        "modal_price": 1780
+      },
+      {
+        "date": "2026-11-26",
+        "modal_price": 1790
+      },
+      {
+        "date": "2026-11-27",
+        "modal_price": 1690
+      }
+    ]
+  },
+  {
+    "crop": "Brinjal",
+    "market": "Hyderabad",
+    "state": "Telangana",
+    "min_price": 2200,
+    "max_price": 2940,
+    "modal_price": 2600,
+    "unit": "Rs/Quintal",
+    "date": "2026-11-27",
+    "history_7d": [
+      {
+        "date": "2026-11-21",
+        "modal_price": 2500
+      },
+      {
+        "date": "2026-11-22",
+        "modal_price": 2530
+      },
+      {
+        "date": "2026-11-23",
+        "modal_price": 2560
+      },
+      {
+        "date": "2026-11-24",
+        "modal_price": 2530
+      },
+      {
+        "date": "2026-11-25",
+        "modal_price": 2560
+      },
+      {
+        "date": "2026-11-26",
+        "modal_price": 2590
+      },
+      {
+        "date": "2026-11-27",
+        "modal_price": 2600
+      }
+    ]
+  },
+  {
+    "crop": "Brinjal",
+    "market": "Bowenpally",
+    "state": "Telangana",
+    "min_price": 2100,
+    "max_price": 2840,
+    "modal_price": 2500,
+    "unit": "Rs/Quintal",
+    "date": "2026-11-27",
+    "history_7d": [
+      {
+        "date": "2026-11-21",
+        "modal_price": 2430
+      },
+      {
+        "date": "2026-11-22",
+        "modal_price": 2460
+      },
+      {
+        "date": "2026-11-23",
+        "modal_price": 2490
+      },
+      {
+        "date": "2026-11-24",
+        "modal_price": 2460
+      },
+      {
+        "date": "2026-11-25",
+        "modal_price": 2490
+      },
+      {
+        "date": "2026-11-26",
+        "modal_price": 2520
+      },
+      {
+        "date": "2026-11-27",
+        "modal_price": 2500
+      }
+    ]
+  },
+  {
+    "crop": "Brinjal",
+    "market": "Guntur",
+    "state": "Andhra Pradesh",
+    "min_price": 2050,
+    "max_price": 2790,
+    "modal_price": 2450,
+    "unit": "Rs/Quintal",
+    "date": "2026-11-27",
+    "history_7d": [
+      {
+        "date": "2026-11-21",
+        "modal_price": 2330
+      },
+      {
+        "date": "2026-11-22",
+        "modal_price": 2360
+      },
+      {
+        "date": "2026-11-23",
+        "modal_price": 2390
+      },
+      {
+        "date": "2026-11-24",
+        "modal_price": 2360
+      },
+      {
+        "date": "2026-11-25",
+        "modal_price": 2390
+      },
+      {
+        "date": "2026-11-26",
+        "modal_price": 2420
+      },
+      {
+        "date": "2026-11-27",
+        "modal_price": 2450
+      }
+    ]
+  },
+  {
+    "crop": "Brinjal",
+    "market": "Kurnool",
+    "state": "Andhra Pradesh",
+    "min_price": 1930,
+    "max_price": 2670,
+    "modal_price": 2330,
+    "unit": "Rs/Quintal",
+    "date": "2026-11-27",
+    "history_7d": [
+      {
+        "date": "2026-11-21",
+        "modal_price": 2260
+      },
+      {
+        "date": "2026-11-22",
+        "modal_price": 2290
+      },
+      {
+        "date": "2026-11-23",
+        "modal_price": 2320
+      },
+      {
+        "date": "2026-11-24",
+        "modal_price": 2290
+      },
+      {
+        "date": "2026-11-25",
+        "modal_price": 2320
+      },
+      {
+        "date": "2026-11-26",
+        "modal_price": 2350
+      },
+      {
+        "date": "2026-11-27",
+        "modal_price": 2330
+      }
+    ]
+  },
+  {
+    "crop": "Brinjal",
+    "market": "Pune",
+    "state": "Maharashtra",
+    "min_price": 2290,
+    "max_price": 3030,
+    "modal_price": 2690,
+    "unit": "Rs/Quintal",
+    "date": "2026-11-27",
+    "history_7d": [
+      {
+        "date": "2026-11-21",
+        "modal_price": 2570
+      },
+      {
+        "date": "2026-11-22",
+        "modal_price": 2600
+      },
+      {
+        "date": "2026-11-23",
+        "modal_price": 2630
+      },
+      {
+        "date": "2026-11-24",
+        "modal_price": 2600
+      },
+      {
+        "date": "2026-11-25",
+        "modal_price": 2630
+      },
+      {
+        "date": "2026-11-26",
+        "modal_price": 2660
+      },
+      {
+        "date": "2026-11-27",
+        "modal_price": 2690
+      }
+    ]
+  },
+  {
+    "crop": "Okra",
+    "market": "Nashik",
+    "state": "Maharashtra",
+    "min_price": 3130,
+    "max_price": 3960,
+    "modal_price": 3580,
+    "unit": "Rs/Quintal",
+    "date": "2026-11-27",
+    "history_7d": [
+      {
+        "date": "2026-11-21",
+        "modal_price": 3270
+      },
+      {
+        "date": "2026-11-22",
+        "modal_price": 3300
+      },
+      {
+        "date": "2026-11-23",
+        "modal_price": 3330
+      },
+      {
+        "date": "2026-11-24",
+        "modal_price": 3300
+      },
+      {
+        "date": "2026-11-25",
+        "modal_price": 3330
+      },
+      {
+        "date": "2026-11-26",
+        "modal_price": 3360
+      },
+      {
+        "date": "2026-11-27",
+        "modal_price": 3580
+      }
+    ]
+  },
+  {
+    "crop": "Okra",
+    "market": "Lasalgaon",
+    "state": "Maharashtra",
+    "min_price": 3190,
+    "max_price": 4020,
+    "modal_price": 3640,
+    "unit": "Rs/Quintal",
+    "date": "2026-11-27",
+    "history_7d": [
+      {
+        "date": "2026-11-21",
+        "modal_price": 3360
+      },
+      {
+        "date": "2026-11-22",
+        "modal_price": 3390
+      },
+      {
+        "date": "2026-11-23",
+        "modal_price": 3420
+      },
+      {
+        "date": "2026-11-24",
+        "modal_price": 3390
+      },
+      {
+        "date": "2026-11-25",
+        "modal_price": 3420
+      },
+      {
+        "date": "2026-11-26",
+        "modal_price": 3450
+      },
+      {
+        "date": "2026-11-27",
+        "modal_price": 3640
+      }
+    ]
+  },
+  {
+    "crop": "Okra",
+    "market": "Bengaluru",
+    "state": "Karnataka",
+    "min_price": 3050,
+    "max_price": 3880,
+    "modal_price": 3500,
+    "unit": "Rs/Quintal",
+    "date": "2026-11-27",
+    "history_7d": [
+      {
+        "date": "2026-11-21",
+        "modal_price": 3170
+      },
+      {
+        "date": "2026-11-22",
+        "modal_price": 3200
+      },
+      {
+        "date": "2026-11-23",
+        "modal_price": 3230
+      },
+      {
+        "date": "2026-11-24",
+        "modal_price": 3200
+      },
+      {
+        "date": "2026-11-25",
+        "modal_price": 3230
+      },
+      {
+        "date": "2026-11-26",
+        "modal_price": 3260
+      },
+      {
+        "date": "2026-11-27",
+        "modal_price": 3500
+      }
+    ]
+  },
+  {
+    "crop": "Okra",
+    "market": "Kolar",
+    "state": "Karnataka",
+    "min_price": 2860,
+    "max_price": 3690,
+    "modal_price": 3310,
+    "unit": "Rs/Quintal",
+    "date": "2026-11-27",
+    "history_7d": [
+      {
+        "date": "2026-11-21",
+        "modal_price": 3050
+      },
+      {
+        "date": "2026-11-22",
+        "modal_price": 3080
+      },
+      {
+        "date": "2026-11-23",
+        "modal_price": 3110
+      },
+      {
+        "date": "2026-11-24",
+        "modal_price": 3080
+      },
+      {
+        "date": "2026-11-25",
+        "modal_price": 3110
+      },
+      {
+        "date": "2026-11-26",
+        "modal_price": 3140
+      },
+      {
+        "date": "2026-11-27",
+        "modal_price": 3310
+      }
+    ]
+  },
+  {
+    "crop": "Okra",
+    "market": "Agra",
+    "state": "Uttar Pradesh",
+    "min_price": 2750,
+    "max_price": 3580,
+    "modal_price": 3200,
+    "unit": "Rs/Quintal",
+    "date": "2026-11-27",
+    "history_7d": [
+      {
+        "date": "2026-11-21",
+        "modal_price": 2890
+      },
+      {
+        "date": "2026-11-22",
+        "modal_price": 2920
+      },
+      {
+        "date": "2026-11-23",
+        "modal_price": 2950
+      },
+      {
+        "date": "2026-11-24",
+        "modal_price": 2920
+      },
+      {
+        "date": "2026-11-25",
+        "modal_price": 2950
+      },
+      {
+        "date": "2026-11-26",
+        "modal_price": 2980
+      },
+      {
+        "date": "2026-11-27",
+        "modal_price": 3200
+      }
+    ]
+  },
+  {
+    "crop": "Cabbage",
+    "market": "Warangal",
+    "state": "Telangana",
+    "min_price": 1170,
+    "max_price": 1730,
+    "modal_price": 1470,
+    "unit": "Rs/Quintal",
+    "date": "2026-11-27",
+    "history_7d": [
+      {
+        "date": "2026-11-21",
+        "modal_price": 1500
+      },
+      {
+        "date": "2026-11-22",
+        "modal_price": 1510
+      },
+      {
+        "date": "2026-11-23",
+        "modal_price": 1520
+      },
+      {
+        "date": "2026-11-24",
+        "modal_price": 1470
+      },
+      {
+        "date": "2026-11-25",
+        "modal_price": 1480
+      },
+      {
+        "date": "2026-11-26",
+        "modal_price": 1490
+      },
+      {
+        "date": "2026-11-27",
+        "modal_price": 1470
+      }
+    ]
+  },
+  {
+    "crop": "Cabbage",
+    "market": "Vijayawada",
+    "state": "Andhra Pradesh",
+    "min_price": 1190,
+    "max_price": 1750,
+    "modal_price": 1490,
+    "unit": "Rs/Quintal",
+    "date": "2026-11-27",
+    "history_7d": [
+      {
+        "date": "2026-11-21",
+        "modal_price": 1540
+      },
+      {
+        "date": "2026-11-22",
+        "modal_price": 1550
+      },
+      {
+        "date": "2026-11-23",
+        "modal_price": 1560
+      },
+      {
+        "date": "2026-11-24",
+        "modal_price": 1510
+      },
+      {
+        "date": "2026-11-25",
+        "modal_price": 1520
+      },
+      {
+        "date": "2026-11-26",
+        "modal_price": 1530
+      },
+      {
+        "date": "2026-11-27",
+        "modal_price": 1490
+      }
+    ]
+  },
+  {
+    "crop": "Cabbage",
+    "market": "Nagpur",
+    "state": "Maharashtra",
+    "min_price": 1120,
+    "max_price": 1680,
+    "modal_price": 1420,
+    "unit": "Rs/Quintal",
+    "date": "2026-11-27",
+    "history_7d": [
+      {
+        "date": "2026-11-21",
+        "modal_price": 1440
+      },
+      {
+        "date": "2026-11-22",
+        "modal_price": 1450
+      },
+      {
+        "date": "2026-11-23",
+        "modal_price": 1460
+      },
+      {
+        "date": "2026-11-24",
+        "modal_price": 1410
+      },
+      {
+        "date": "2026-11-25",
+        "modal_price": 1420
+      },
+      {
+        "date": "2026-11-26",
+        "modal_price": 1430
+      },
+      {
+        "date": "2026-11-27",
+        "modal_price": 1420
+      }
+    ]
+  },
+  {
+    "crop": "Cabbage",
+    "market": "Hubballi",
+    "state": "Karnataka",
+    "min_price": 1130,
+    "max_price": 1690,
+    "modal_price": 1430,
+    "unit": "Rs/Quintal",
+    "date": "2026-11-27",
+    "history_7d": [
+      {
+        "date": "2026-11-21",
+        "modal_price": 1480
+      },
+      {
+        "date": "2026-11-22",
+        "modal_price": 1490
+      },
+      {
+        "date": "2026-11-23",
+        "modal_price": 1500
+      },
+      {
+        "date": "2026-11-24",
+        "modal_price": 1450
+      },
+      {
+        "date": "2026-11-25",
+        "modal_price": 1460
+      },
+      {
+        "date": "2026-11-26",
+        "modal_price": 1470
+      },
+      {
+        "date": "2026-11-27",
+        "modal_price": 1430
+      }
+    ]
+  },
+  {
+    "crop": "Cabbage",
+    "market": "Lucknow",
+    "state": "Uttar Pradesh",
+    "min_price": 1100,
+    "max_price": 1660,
+    "modal_price": 1400,
+    "unit": "Rs/Quintal",
+    "date": "2026-11-27",
+    "history_7d": [
+      {
+        "date": "2026-11-21",
+        "modal_price": 1420
+      },
+      {
+        "date": "2026-11-22",
+        "modal_price": 1430
+      },
+      {
+        "date": "2026-11-23",
+        "modal_price": 1440
+      },
+      {
+        "date": "2026-11-24",
+        "modal_price": 1390
+      },
+      {
+        "date": "2026-11-25",
+        "modal_price": 1400
+      },
+      {
+        "date": "2026-11-26",
+        "modal_price": 1410
+      },
+      {
+        "date": "2026-11-27",
+        "modal_price": 1400
+      }
+    ]
+  },
+  {
+    "crop": "Onion",
+    "market": "Hyderabad",
+    "state": "Telangana",
+    "min_price": 2310,
+    "max_price": 3030,
+    "modal_price": 2710,
+    "unit": "Rs/Quintal",
+    "date": "2026-11-27",
+    "history_7d": [
+      {
+        "date": "2026-11-21",
+        "modal_price": 2940
+      },
+      {
+        "date": "2026-11-22",
+        "modal_price": 2960
+      },
+      {
+        "date": "2026-11-23",
+        "modal_price": 2940
+      },
+      {
+        "date": "2026-11-24",
+        "modal_price": 2960
+      },
+      {
+        "date": "2026-11-25",
+        "modal_price": 2940
+      },
+      {
+        "date": "2026-11-26",
+        "modal_price": 2960
+      },
+      {
+        "date": "2026-11-27",
+        "modal_price": 2710
+      }
+    ]
+  },
+  {
+    "crop": "Potato",
+    "market": "Hyderabad",
+    "state": "Telangana",
+    "min_price": 1570,
+    "max_price": 2110,
+    "modal_price": 1870,
+    "unit": "Rs/Quintal",
+    "date": "2026-11-27",
+    "history_7d": [
+      {
+        "date": "2026-11-21",
+        "modal_price": 1840
+      },
+      {
+        "date": "2026-11-22",
+        "modal_price": 1860
+      },
+      {
+        "date": "2026-11-23",
+        "modal_price": 1840
+      },
+      {
+        "date": "2026-11-24",
+        "modal_price": 1860
+      },
+      {
+        "date": "2026-11-25",
+        "modal_price": 1840
+      },
+      {
+        "date": "2026-11-26",
+        "modal_price": 1860
+      },
+      {
+        "date": "2026-11-27",
+        "modal_price": 1870
+      }
+    ]
+  },
+  {
+    "crop": "Rice",
+    "market": "Hyderabad",
+    "state": "Telangana",
+    "min_price": 3400,
+    "max_price": 4030,
+    "modal_price": 3750,
+    "unit": "Rs/Quintal",
+    "date": "2026-11-27",
+    "history_7d": [
+      {
+        "date": "2026-11-21",
+        "modal_price": 3490
+      },
+      {
+        "date": "2026-11-22",
+        "modal_price": 3510
+      },
+      {
+        "date": "2026-11-23",
+        "modal_price": 3490
+      },
+      {
+        "date": "2026-11-24",
+        "modal_price": 3510
+      },
+      {
+        "date": "2026-11-25",
+        "modal_price": 3490
+      },
+      {
+        "date": "2026-11-26",
+        "modal_price": 3510
+      },
+      {
+        "date": "2026-11-27",
+        "modal_price": 3750
+      }
+    ]
+  },
+  {
+    "crop": "Chilli",
+    "market": "Hyderabad",
+    "state": "Telangana",
+    "min_price": 14890,
+    "max_price": 17050,
+    "modal_price": 16090,
+    "unit": "Rs/Quintal",
+    "date": "2026-11-27",
+    "history_7d": [
+      {
+        "date": "2026-11-21",
+        "modal_price": 14890
+      },
+      {
+        "date": "2026-11-22",
+        "modal_price": 14910
+      },
+      {
+        "date": "2026-11-23",
+        "modal_price": 14890
+      },
+      {
+        "date": "2026-11-24",
+        "modal_price": 14910
+      },
+      {
+        "date": "2026-11-25",
+        "modal_price": 14890
+      },
+      {
+        "date": "2026-11-26",
+        "modal_price": 14910
+      },
+      {
+        "date": "2026-11-27",
+        "modal_price": 16090
+      }
+    ]
+  }
+]
