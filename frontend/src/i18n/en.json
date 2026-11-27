@@ -1,0 +1,64 @@
+{
+  "appName": "KisanVani",
+  "tagline": "Today's Mandi Prices by Voice",
+  "languageLabel": "Language",
+  "badges": {
+    "dataLive": "Data: Live",
+    "dataDemo": "Data: Demo",
+    "llmLive": "Intent: LLM",
+    "llmRules": "Intent: Rules",
+    "twilioConfigured": "Phone line: Active",
+    "twilioUnset": "Phone line: key not set"
+  },
+  "banners": {
+    "demoData": "Demo data: key not set",
+    "llmRules": "LLM key not set, using basic matching",
+    "phoneUnset": "Phone line: key not set"
+  },
+  "voice": {
+    "tapToSpeak": "Tap Mic & Ask Price",
+    "listening": "Listening... Speak now",
+    "stopListening": "Tap to Stop",
+    "placeholder": "Or type here (e.g. Tomato price in Hyderabad)",
+    "searchBtn": "Check Price",
+    "searching": "Checking...",
+    "unsupported": "Voice mic is not supported in this browser. Type your question below.",
+    "tryAsking": "Quick try:",
+    "samples": [
+      "Tomato price in Hyderabad",
+      "Onion price in Nashik",
+      "Chilli price in Guntur",
+      "Potato price in Agra"
+    ]
+  },
+  "answer": {
+    "modalPrice": "Modal Price",
+    "minPrice": "Min",
+    "maxPrice": "Max",
+    "perQuintal": "per quintal",
+    "trendTitle": "7-Day Price Trend",
+    "adviceTitle": "Market Advice",
+    "speakAgain": "Speak again",
+    "stopSpeaking": "Stop",
+    "demoTag": "Demo Data",
+    "liveTag": "Live Agmarknet"
+  },
+  "compare": {
+    "title": "Compare 5 Nearest Markets",
+    "market": "Market",
+    "state": "State",
+    "range": "Min - Max",
+    "modal": "Modal Price",
+    "best": "Best Price"
+  },
+  "history": {
+    "title": "Recent Queries",
+    "subtitle": "Tap any past search to view again",
+    "empty": "No queries yet. Ask about a crop price above!"
+  },
+  "errors": {
+    "micFailed": "Could not hear you, please try again",
+    "notFound": "No price found for this crop today",
+    "network": "Could not reach the price service. Please try again."
+  }
+}
